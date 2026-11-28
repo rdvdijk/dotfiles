@@ -1,6 +1,7 @@
 alias ls='ls --color=auto'
 alias l='ls -al'
 alias mv='mv -i'
+alias vim='nvim'
 
 # audio tools
 alias fb='flac --best --delete-input-file *.wav'
