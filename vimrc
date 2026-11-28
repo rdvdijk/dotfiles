@@ -49,6 +49,12 @@ hi Search term=reverse ctermbg=7 guibg=Yellow
 set undofile " Maintain undo history between sessions
 set undodir=~/.vim/undo
 
+" Store backups and swap files outside of current folder
+silent !mkdir -p ~/.vim/backup > /dev/null 2>&1
+set backupdir=$HOME/.vim/backup
+silent !mkdir -p ~/.vim/swap > /dev/null 2>&1
+set directory=$HOME/.vim/swap
+
 " Set Airline theme
 let g:airline_theme='solarized'
 
