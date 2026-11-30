@@ -26,9 +26,8 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require('lazy').setup({
-  {
-    'nvim-lualine/lualine.nvim',
-    opts = { options = { theme = 'solarized' } },
+  spec = {
+    { import = 'plugins' },
   },
 })
 
