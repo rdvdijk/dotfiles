@@ -7,3 +7,4 @@ alias vim='nvim'
 alias fb='flac --best --delete-input-file *.wav'
 alias sbe='shnlen *.flac'
 alias sbefix="shnfix -o 'flac flac --best -o %f -' *.flac"
+alias cds='source /home/rustradio/radio/rust-radio-scripts/cd-show.sh'
